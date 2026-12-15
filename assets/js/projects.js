@@ -1,33 +1,111 @@
 const projects = [
   {
-    id: "portfolio-0",
-    title: "Multiplo Open Robot System",
-    tags: ["robotics", "startup"],
-    thumbnail: "assets/img/portfolio/thumbs/multiplo-thumb.jpg",
-    image: "assets/img/portfolio/multiplo.jpg",
-    link: "https://www.kickstarter.com/projects/1689254125/multiplo-create-your-own-robot",
-    linkText: "Kickstarter Campaign",
-    description: "We develop this system in order to prototype robots. But we ended up inventing a platform to build things. We have been using it at public schools and it has proved to be suitable as teaching material. They are currently using it for STEM Education (Science, Technology, Engineering and Mathematics) for young students.<br>Making a robot was a challenge some time ago, and only a few could have access to that. We want to reach a critical mass that allows us to break boundaries. We have found Arduino's philosophy inspiring. We think that it's time that their concept spreads to other areas.<br>We want our fully Open Source Robot Kit to get into the hands of educators, artists and any kind of creative people. It is our dream to get robotics close to people. We think it’s time for a change. Robotics for Everybody!"
+    id: "portfolio-20",
+    thumbnail: "assets/img/portfolio/haptic-harness.svg",
+    image: "assets/img/portfolio/haptic-harness.svg",
+    title: "HapticHarness — Wearable Haptic Communication",
+    tags: ["accessibility","Pcomp"],
+    link: "https://www.utm.utoronto.ca/main-news/signals-summit-utm-prof-creates-sensory-vest-deafblind-everest-climber",
+    linkText: "University of Toronto Mississauga",
+    description: "How can a climbing partner communicate directions through touch? I contributed electronics engineering and accessibility expertise to HapticHarness, a wearable system that translates directions into vibration patterns at the shoulders and waist. I worked with DeafBlind mountaineer Dr. Karolina Pakėnaitė, Dr. Leon Lu at the University of Toronto Mississauga, Hapticlabs and designer Hayley Stolee-Smith as Karolina prepared for an attempt to climb Mount Everest.",
+    resources: [
+      {"label":"U of T Magazine","href":"https://magazine.utoronto.ca/research-ideas/haptic-communication-wearable/"}
+    ]
   },
   {
-    id: "portfolio-1",
-    title: "Plobot: a physical programmable robot",
-    tags: ["coding", "startup"],
-    thumbnail: "assets/img/portfolio/thumbs/plobot.jpg",
-    image: "assets/img/portfolio/plobot.jpeg",
-    link: "https://www.kickstarter.com/projects/1365116576/plobot-a-robot-coding-companion",
-    linkText: "Kickstarter Campaign",
-    description: "Plobot is a fun, educational robot that teaches young learners coding concepts without all the messy syntax – and without any need for computer screens. They will learn about algorithms, loops, conditionals, and more, all while having a blast with their favorite new toy!<br>Command cards are at the core of the Plobot experience, making every interaction tactile and hands-on. Each Command Card represents a block of code. Tap or swipe them on Plobot's head to string them together and create a \"program\" the robot follows - with the \"play\" card as an execute function. The base set lays the building blocks for controlling Plobot, while our expansion sets allow the robot to grow with your child's abilities, creating countless possible combinations!"
+    id: "portfolio-11",
+    title: "DigiCrip — Digital Art Residency and Exhibition",
+    tags: ["accessibility"],
+    thumbnail: "assets/img/portfolio/thumbs/digicrip.jpg",
+    image: "assets/img/portfolio/digicrip.jpg",
+    link: "https://www.youtube.com/watch?v=3peBH448Ku0",
+    linkText: "Watch the exhibition",
+    description: "As part of my doctoral research at Carleton University, I organized a residency for six digital artists with disabilities. As the artists developed original work, we explored how new input devices fit into their creative routines and when they got in the way. The residency culminated in an exhibition at NYU Shanghai’s Interactive Media Arts Gallery and led me to explore art residencies as a research method in HCI."
+  },
+  {
+    id: "portfolio-10",
+    title: "Adaptive Stylus — Accessible Pen-Based Interaction",
+    tags: ["accessibility","Pcomp"],
+    thumbnail: "assets/img/portfolio/thumbs/TEI.jpg",
+    image: "assets/img/portfolio/TEI.jpg",
+    link: "https://doi.org/10.1145/3731459.3773320",
+    linkText: "ACM TEI 2026 paper",
+    description: "I worked with digital artists with upper limb motor impairments to explore how pen gestures could support their creative workflows. I developed a flexible 3D-printed stylus sleeve with capacitive and inertial sensors to capture finger and pen movements. In co-design sessions, we investigated how physical comfort, gesture recognition and the effort of remembering gestures affected creative flow.",
+    resources: [
+      {"label":"Watch the demonstration","href":"https://www.youtube.com/watch?v=_npEp0rxVqc"}
+    ]
+  },
+  {
+    id: "portfolio-5",
+    title: "roboVR — Mixed Reality for Blind and Low Vision Students",
+    tags: ["robotics","accessibility"],
+    thumbnail: "assets/img/portfolio/thumbs/roboVR-thumb.jpg",
+    image: "assets/img/portfolio/roboVR-poster-jpg.jpg",
+    link: "https://youtu.be/3Qci7ibDUmo",
+    linkText: "Watch roboVR",
+    description: "I collaborated on a mixed reality simulation to explore how blind and low vision people could practise navigating unfamiliar spaces. We used OptiTrack cameras to track mobile robots built around ESP32 microcontrollers and streamed their positions into Unity. This let us simulate moving obstacles in places such as streets and metro stations.",
+    resources: [
+      {"label":"Graphics Interface 2023 poster","href":"https://cil.csit.carleton.ca/b/wp-content/uploads/2023/09/roboVR-poster-GI23-v4.pdf"},
+      {"label":"Project notes","href":"https://crystalline-watchmaker-2c3.notion.site/VR-x-Robotics-7250ce98e0a648a38ba835e766e56b52?pvs=4"}
+    ]
+  },
+  {
+    id: "portfolio-4",
+    title: "Swarmesh — Swarm Robotics",
+    tags: ["robotics","Pcomp"],
+    thumbnail: "assets/img/portfolio/thumbs/swarmesh.jpg",
+    image: "assets/img/portfolio/swarmesh.jpg",
+    link: "https://youtu.be/I7t3BeKucWY",
+    linkText: "Watch the robots",
+    description: "At NYU Shanghai, I developed Swarmesh to study how small mobile robots communicate and coordinate their movements. In one demonstration, a group of robots spells out “NYU”. I documented the mechanical design, electronics and embedded programming so other researchers and educators could follow our design decisions and build on the platform.",
+    resources: [
+      {"label":"Research paper","href":"https://github.com/todocono/swarmesh/blob/master/DOC/Paper/SWARM_2019_paper.pdf"},
+      {"label":"GitHub repository","href":"https://github.com/todocono/swarmesh"},
+      {"label":"Hackaday build log","href":"https://hackaday.io/project/165119-swarmesh-nyu-shanghai"}
+    ]
   },
   {
     id: "portfolio-2",
-    title: "Kreators Kit",
-    tags: ["Pcomp", "teaching"],
+    title: "Kreator’s Kit — Physical Computing for Young Learners",
+    tags: ["Pcomp","teaching","robotics"],
     thumbnail: "https://cdn.hackaday.io/images/5483351535480768267.JPG",
     image: "https://cdn.hackaday.io/images/5483351535480768267.JPG",
     link: "https://hackaday.io/project/160689-kreators-kit",
-    linkText: "Project Link",
-    description: "A DIY kit for young creators that makes learning physical computing and robotics accessible and fun, focusing on sensor integration. We had the combined experience of teaching with Arduino for some 15 years among the whole team, but all of us felt frustrated in a way or other by the way hardware was not really connected with the learning journey a beginner would face."
+    linkText: "Hackaday project and build logs",
+    description: "While teaching summer camps at Koding Kreators, we wanted students to spend more time experimenting with their ideas and less time setting up hardware. Drawing on my experience with Multiplo and Plobot, I co-designed an Arduino-compatible board for young learners. We developed firmware examples and a Scratch extension so students could explore electronics and robotics at different levels of programming experience."
+  },
+  {
+    id: "portfolio-1",
+    title: "Plobot — Learning to Code Through Play",
+    tags: ["robotics","teaching","startup","Pcomp"],
+    thumbnail: "assets/img/portfolio/thumbs/plobot.jpg",
+    image: "assets/img/portfolio/plobot.jpeg",
+    link: "https://www.kickstarter.com/projects/1365116576/plobot-a-robot-coding-companion",
+    linkText: "Kickstarter campaign",
+    description: "How can children learn programming before they can read? I co-designed Plobot, a screen-free robot that children as young as four can program by tapping physical cards on its head. I worked on the robot, its tangible programming language and the accompanying activities. Teaching in four international schools in Shanghai gave me a chance to explore how children learn to sequence instructions through storytelling and play.",
+    resources: [
+      {"label":"GitHub repository","href":"https://github.com/todocono/plobot"},
+      {"label":"Firmware","href":"https://github.com/todocono/plobot-soft"},
+      {"label":"Electronics and PCB","href":"https://github.com/todocono/plobot-PCB"},
+      {"label":"Industrial design","href":"https://github.com/todocono/Plobot-ID"}
+    ]
+  },
+  {
+    id: "portfolio-0",
+    title: "Multiplo — Open-Source Modular Robotics",
+    tags: ["robotics","teaching","startup","Pcomp"],
+    thumbnail: "assets/img/portfolio/thumbs/multiplo-thumb.jpg",
+    image: "assets/img/portfolio/multiplo.jpg",
+    link: "https://www.kickstarter.com/projects/1689254125/multiplo-create-your-own-robot",
+    linkText: "Kickstarter campaign",
+    description: "I co-created Multiplo so students, educators and makers could design, build and modify their own robots. We combined Arduino-based electronics with modular mechanical parts and published the design files, schematics and software. The project received support from Argentina’s Ministry of Education and an international community of Kickstarter backers.",
+    resources: [
+      {"label":"GitHub repositories","href":"https://github.com/multiplo"},
+      {"label":"Mechanical design","href":"https://github.com/multiplo/mechanics"},
+      {"label":"Electronics","href":"https://github.com/multiplo/electronics"},
+      {"label":"Software","href":"https://github.com/multiplo/soft"},
+      {"label":"Documentation","href":"https://github.com/multiplo/doc"}
+    ]
   },
   {
     id: "portfolio-3",
@@ -40,28 +118,8 @@ const projects = [
     description: "Back in 2014, Shanghai TV featured in their creative spot the platform Multiplo. I also recorded a series of tutorials to explain how to use it to prototype robotics quickly. Beware: it's mostly in Chinese, and I am so nervous that I can barely make sense of myself."
   },
   {
-    id: "portfolio-4",
-    title: "Swarmesh - a swarm mesh",
-    tags: ["robotics"],
-    thumbnail: "assets/img/portfolio/thumbs/swarmesh.jpg",
-    image: "assets/img/portfolio/swarmesh.jpg",
-    link: "https://hackaday.io/project/165119-swarmesh-nyu-shanghai",
-    linkText: "Project Link",
-    description: "Our project aims to design and build our own scalable swarm robot platform by optimizing a set of criteria, such as cost, programmability, size, and simplicity. Designing a mobile platform that can be scalable to present swarm behaviour faces many challenges that scientists are trying to solve worldwide.<br>By prototyping a different design born from the analysis of other robots, we will evaluate our solution on how it is more effective. This project will benefit future research on swarm robotics since it aims to provide a feature of swarm robot systems with a more straightforward design. Furthermore, we expect the project to be integrated with other fields, such as rescue robots, and medical robots, to provide the advantages of a swarm robot system."
-  },
-  {
-    id: "portfolio-5",
-    title: "roboVR",
-    tags: ["robotics", "accessibility"],
-    thumbnail: "assets/img/portfolio/thumbs/roboVR-thumb.jpg",
-    image: "assets/img/portfolio/roboVR-poster-jpg.jpg",
-    link: "https://crystalline-watchmaker-2c3.notion.site/VR-x-Robotics-7250ce98e0a648a38ba835e766e56b52?pvs=4",
-    linkText: "Read notes",
-    description: "This research explores the potential of combining virtual reality (VR) and robotic technologies to create a safe and interactive learning environment for people who are blind and low vision (BLV). The paper presents a case study called roboVR, which integrates motion capture, obstacle avoidance robots, and VR to simulate real-world scenarios for blind and low vision users.<br>The goal is to provide a realistic training environment for individuals to navigate unfamiliar spaces, such as streets or metro stations. The research team utilized OptiTrack cameras and ESP32 robots to capture real-world position data and stream it to Unity for creating the VR environment."
-  },
-  {
     id: "portfolio-6",
-    title: "Perspective: a VR experience about accessiblity",
+    title: "Perspective: a VR experience about accessibility",
     tags: ["accessibility"],
     thumbnail: "assets/img/portfolio/thumbs/perspective-thumb.jpg",
     image: "assets/img/portfolio/perspective.jpg",
@@ -98,26 +156,6 @@ const projects = [
     link: "https://github.com/todocono/XAC-PACK",
     linkText: "Check out the Github Repo",
     description: "Pack for Xbox Adaptive Controller (XAC), to allow Bluetooth wheelchair controllers to play with XBOX. This project was developed for the Children's Hospital Eastern Ontario (CHEO) by volunteers at TETRA SOCIETY. I was in charge of the third iteration of hardware and software, collaborating with occupational therapists, people with disabilities, and XBOX experts. <a href=\"https://github.com/todocono/XAC-PACK\">Repo here</a>"
-  },
-  {
-    id: "portfolio-10",
-    title: "Pen-Based Gestures Stylus",
-    tags: ["accessibility", "Pcomp"],
-    thumbnail: "assets/img/portfolio/thumbs/TEI.jpg",
-    image: "assets/img/portfolio/TEI.jpg",
-    link: "https://www.youtube.com/watch?v=_npEp0rxVqc",
-    linkText: "Watch the full video here",
-    description: "As part of my research at the Creative Interactions Lab, we developed different versions of sleeves for a stylus, using a TinyML model customized to the particular movements and body shape of the artists we worked with. (<a href=\"https://drive.google.com/file/d/1Xsc7xSfyh6Wvh8-h4hzTVB4Cp9pZVAi0/view?usp=drive_link\">TEI'26 publication</a>)"
-  },
-  {
-    id: "portfolio-11",
-    title: "Digi-Crip Residency 2025",
-    tags: ["accessibility"],
-    thumbnail: "assets/img/portfolio/thumbs/digicrip.jpg",
-    image: "assets/img/portfolio/digicrip.jpg",
-    link: "#",
-    linkText: "",
-    description: "I organized a residency for artists with upper limb motor impairments, to help make true their commitment to developing their careers in creating art with digital media. The residency lasts for three months, while you will develop your own artistic practice."
   },
   {
     id: "portfolio-12",
@@ -198,5 +236,5 @@ const projects = [
     link: "https://youtu.be/n_9sLtCdOjw",
     linkText: "Watch Video",
     description: "A comprehensive introduction to the world of robotics, covering basic concepts, history, and the future of automated systems."
-  },
+  }
 ];

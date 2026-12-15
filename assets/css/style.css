@@ -730,89 +730,76 @@ body {
     left: 0;
 }
 
-.project .ovrly {
-    background: rgba(0, 183, 150, 0.5);
-    position: absolute;
-    height: 100%;
-    left: 0;
-    top: 0;
-    width: 100%;
-    opacity: 0;
-    -webkit-transition: all 0.3s;
-    -moz-transition: all 0.3s;
-    -ms-transition: all 0.3s;
-    -o-transition: all 0.3s;
-    transition: all 0.3s;
-}
-
-.project .buttons {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    -webkit-transform: translate(-50%, -50%);
-    -moz-transform: translate(-50%, -50%);
-    -ms-transform: translate(-50%, -50%);
-    -o-transform: translate(-50%, -50%);
-    transform: translate(-50%, -50%);
-}
-
-.project .buttons a {
-    -webkit-transform: scale(5);
-    -moz-transform: scale(5);
-    -ms-transform: scale(5);
-    -o-transform: scale(5);
-    transform: scale(5);
-    opacity: 0;
-    margin: 0 2px;
-    background: #fff;
-    -webkit-box-shadow: 0 0 1px rgba(0, 0, 0, 0.3);
-    -moz-box-shadow: 0 0 1px rgba(0, 0, 0, 0.3);
-    box-shadow: 0 0 1px rgba(0, 0, 0, 0.3);
-    -webkit-border-radius: 50%;
-    -moz-border-radius: 50%;
-    border-radius: 50%;
-    float: left;
+.project.show-popup {
     display: block;
-    line-height: 40px;
-    outline: none;
-    font-size: 16px;
-    text-align: center;
-    text-decoration: none;
-    width: 40px;
-    height: 40px;
-    color: #343333;
-    -webkit-transition: -webkit-transform 0.3s, opacity 0.3s;
-    -moz-transition: -moz-transform 0.3s, opacity 0.3s;
-    -ms-transition: -ms-transform 0.3s, opacity 0.3s;
-    -o-transition: -o-transform 0.3s, opacity 0.3s;
-    transition: transform 0.3s, opacity 0.3s;
+    background: #122630;
 }
 
-.project .buttons .fa-search {
-    -webkit-transition-delay: 0.1s;
-    -moz-transition-delay: 0.1s;
-    -ms-transition-delay: 0.1s;
-    -o-transition-delay: 0.1s;
-    transition-delay: 0.1s;
+.project-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 36px 14px 14px;
+    background: linear-gradient(transparent, rgba(5, 19, 25, .94) 70%);
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: left;
 }
 
-.project:hover .buttons a {
-    -webkit-transform: scale(1);
-    -moz-transform: scale(1);
-    -ms-transform: scale(1);
-    -o-transform: scale(1);
-    transform: scale(1);
-    opacity: 1;
+.project-caption::after {
+    content: ' +';
+    color: #ffce47;
 }
 
-.project:hover .ovrly {
-    opacity: 1;
+.project:hover .project-caption, .project:focus .project-caption {
+    background: #075d50;
 }
 
-/*----- Hover Effect Portfolio Image [ END ] --------*/
+.project:focus-visible, .project-resources a:focus-visible {
+    outline: 3px solid #075d50;
+    outline-offset: 3px;
+}
+
+.popup_content .project-resources {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.popup_content .project-resources a {
+    margin: 0;
+    width: auto;
+    padding: 10px 14px;
+    color: #075d50;
+    border-color: #075d50;
+}
+
+.popup_content .project-resources a:hover,
+.popup_content .project-resources a:focus {
+    background: #075d50;
+    color: white;
+}
+
+@media (max-width: 540px) {
+    #projects > .mix { width: 100%; }
+}
 
 .pop-up-box {
     display: none;
+}
+
+.popup_cont {
+    width: min(800px, 94vw);
+    z-index: 3010;
+}
+
+.popup_back {
+    z-index: 3000;
 }
 
 .popup_content {

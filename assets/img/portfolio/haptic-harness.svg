@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" role="img" aria-labelledby="title">
+<title id="title">HapticHarness concept diagram with vibration points on both shoulders and above each side of the waist</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10232d"/><stop offset="1" stop-color="#174957"/></linearGradient>
+ <g id="motor" fill="none" stroke="#ffca39">
+  <circle r="40" opacity=".4" stroke-width="2"/><circle r="29" stroke-width="3"/><circle r="16" fill="#ffca39"/>
+ </g>
+ <g id="side">
+  <path d="M285 50 L215 72 Q154 80 143 163 L120 375 M183 203 Q201 310 194 445" stroke="#77b3b5" stroke-width="3" fill="none"/>
+  <path d="M223 72 Q286 176 233 358" fill="none" stroke="#071a21" stroke-width="54"/>
+  <path d="M223 72 Q286 176 233 358" fill="none" stroke="#89b5b4" stroke-width="40"/>
+  <use href="#motor" x="239" y="110"/><use href="#motor" x="239" y="329"/>
+ </g>
+</defs>
+<rect width="640" height="500" fill="url(#bg)"/>
+<path d="M285 50 Q320 124 355 50" fill="none" stroke="#77b3b5" stroke-width="3"/>
+<path d="M241 196 H399 M187 366 H453" stroke="#081e27" stroke-width="36"/>
+<path d="M241 196 H399 M187 366 H453" stroke="#75a6a9" stroke-width="24"/>
+<use href="#side"/><use href="#side" transform="translate(640 0) scale(-1 1)"/>
+<path d="M304 196 H336 M299 366 H341" stroke="#122630" stroke-width="38"/>
+<path d="M312 196 H328 M308 366 H332" stroke="#e7e9df" stroke-width="7"/>
+</svg>

@@ -212,6 +212,7 @@ $(document).ready(function () {
     $(function () {
         $('.show-popup').popup({
             keepInlineChanges: true,
+            closeContent: '<button type="button" class="popup_close" aria-label="Close project">&times;</button>',
             speed: 500
         });
     });

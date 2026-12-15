@@ -13,17 +13,18 @@ function renderProjects(projectsData) {
         const tagClasses = project.tags.join(' ');
         gridItem.className = `col-lg-4 col-md-6 col-sm-4 col-xs-6 mix ${tagClasses}`;
 
-        // Inner structure
-        gridItem.innerHTML = `
-            <div class="project">
-                <img src="${project.thumbnail}" alt="${project.title}">
-                <div class="ovrly"></div>
-                <div class="buttons">
-                    <a href="${project.link}" class="fa fa-link" target="_blank"></a>
-                    <a href="#${project.id}" class="fa fa-search show-popup"></a>
-                </div>
-            </div>
-        `;
+        const preview = document.createElement('a');
+        preview.className = 'project show-popup';
+        preview.href = '#' + project.id;
+        preview.setAttribute('aria-label', 'View project: ' + project.title);
+        const thumbnail = document.createElement('img');
+        thumbnail.src = project.thumbnail;
+        thumbnail.alt = '';
+        const caption = document.createElement('span');
+        caption.className = 'project-caption';
+        caption.textContent = project.title.split(' — ')[0];
+        preview.append(thumbnail, caption);
+        gridItem.appendChild(preview);
         projectsContainer.appendChild(gridItem);
 
         // 2. Create Popup Content
@@ -33,10 +34,6 @@ function renderProjects(projectsData) {
         popupDiv.id = project.id;
 
         const popupImage = project.image ? `<img alt="${project.title}" src="${project.image}" class="hidden-xs">` : '';
-        const linkHtml = project.link && project.link !== '#'
-            ? `<a href="${project.link}" target="_blank">${project.linkText || 'Project Link'}</a>`
-            : '';
-
         popupDiv.innerHTML = `
             ${popupImage}
             <div class="popup-content">
@@ -44,9 +41,20 @@ function renderProjects(projectsData) {
                 <p>
                     ${project.description}
                 </p>
-                ${linkHtml}
+                <div class="project-resources"></div>
             </div>
         `;
+        const resources = popupDiv.querySelector('.project-resources');
+        const primary = { href: project.link, label: project.linkText || 'Project link' };
+        for (const { href, label } of [primary, ...(project.resources || [])]) {
+            if (!href || href === '#') continue;
+            const link = document.createElement('a');
+            link.href = href;
+            link.textContent = label;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            resources.appendChild(link);
+        }
         projectsContainer.appendChild(popupDiv);
     });
 }
